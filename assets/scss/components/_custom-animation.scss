@@ -1,0 +1,80 @@
+@use '../utils/' as *;
+
+.tpFadeInUp {
+  animation: tpfadeInUp 2s ease-out forwards;
+  opacity: 0;
+}
+@keyframes tpfadeInUp {
+  from {
+    opacity: 0;
+    transform: translateY(30px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+.tpFadeInLeft {
+  animation: tpfadeInLeft 2s ease-out forwards;
+  opacity: 0;
+}
+@keyframes tpfadeInLeft {
+  from {
+    opacity: 0;
+    transform: translateX(-30px);
+  }
+  to {
+    opacity: 1;
+    transform: translateX(0);
+  }
+}
+
+.tpFadeInRight{
+  animation: tpfadeInRight 2s ease-out forwards;
+  opacity: 0;
+}
+@keyframes tpfadeInRight {
+  from {
+    opacity: 0;
+    transform: translateX(30px);
+  }
+  to {
+    opacity: 1;
+    transform: translateX(0);
+  }
+}
+
+  @keyframes tpfadeInDown {
+    0% {
+      opacity: 0;
+      transform: translateY(-100%);
+    }
+    100% {
+      opacity: 1;
+      transform: translateY(0);
+    }
+  }
+  
+  .tpfadeInDown {
+    animation: tpfadeInDown 1s ease-out forwards;
+  }
+
+
+
+.tpZoomIn {
+  animation: tpZoomIn 2s ease-out forwards;
+  opacity: 0;
+}
+@keyframes tpZoomIn {
+  from {
+    opacity: 0;
+    transform: scale(.7);
+  }
+  to {
+    opacity: 1;
+    transform: scale(1);
+  }
+}
+
+

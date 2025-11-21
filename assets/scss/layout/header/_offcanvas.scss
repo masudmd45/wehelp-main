@@ -1,0 +1,75 @@
+@use '../../utils/' as *;
+
+/*  3.2 Offcanvas  */
+
+.tp-offcanvas {
+	position: fixed;
+	right: 0;
+	z-index: 99;
+	top: 0;
+	width: 400px;
+	background: #fff;
+	padding: 50px 40px;
+    height: 100%;
+    overflow-y: scroll;
+    @include translateX(100%);
+    @include tp-transition(.4s);
+    &-open{
+        @include translateX(0);
+    }
+    @media #{$xs} {
+        width: 100%;
+    } 
+    @media #{$sm} {
+        width: 400px;
+    } 
+    &-overlay{
+        position: fixed;
+        height: 100%;
+        width: 100%;
+        background: #000;
+        z-index: 15;
+        opacity: 0;
+        transition: .3s;
+        visibility: hidden;
+        &-open{
+            opacity: .4;
+            visibility: visible;
+        }
+    }
+    &-header {
+        display: flex;
+        justify-content: space-between;
+        align-items: center;
+    }
+    &-close{
+        &-button {
+            font-size: 28px;
+            color: var(--tp-heading-color);
+        }
+    }
+    &-gallery {
+        display: grid;
+        grid-gap: 10px;
+        grid-template-columns: auto auto auto auto;
+    }
+    &-info {
+        & span {
+            display: block;
+            margin-bottom: 4px;
+        }
+    }
+    &-social {
+        & a {
+            height: 44px;
+            width: 44px;
+            background-color: var(--tp-primary-color);
+            border-radius: 12px;
+            display: inline-block;
+            text-align: center;
+            line-height: 42px;
+            margin-right: 2px;
+            color: #fff;
+        }
+    }
+}

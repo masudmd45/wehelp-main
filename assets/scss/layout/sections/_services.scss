@@ -1,0 +1,171 @@
+@use '../../utils/' as *;
+
+/*  3.8 Services  */
+
+.tpservices{
+    border-radius: 16px 16px 0 0;
+    padding: 50px 15px;
+    border-bottom: 4px solid #F55;
+    @include tp-transition();
+    &-style{
+        &-2{
+            & .tpservices__title {
+                &:hover{
+                    color: #36E0D1;
+                }
+            }
+            & .tp-btn-text{
+                &:hover{
+                     color: #36E0D1;
+                }
+            }
+        }
+        &-3{
+            & .tpservices__title {
+                &:hover{
+                    color: #EFCB4A;
+                }
+            }
+            & .tp-btn-text{
+                &:hover{
+                     color: #EFCB4A;
+                }
+            }
+        }
+        &-4{
+            & .tpservices__title {
+                &:hover{
+                    color: #B855FF;
+                }
+            }
+            & .tp-btn-text{
+                &:hover{
+                     color: #B855FF;
+                }
+            }
+        }
+    } 
+    &-area-margin{
+        margin-top: -140px;
+    }
+    &__title{
+        font-size: 24px;
+        &:hover{
+            color: #F55;
+        }
+        &-2{
+            font-size: 23px;
+            color: #0D594A;
+            margin-bottom: 10px;
+            letter-spacing: inherit;
+            &:hover{
+                     color: #EFCB4A;
+                }
+        }
+    }
+    &:hover{
+        transform: translateY(-10px);
+        box-shadow: 0px 20px 60px 0px rgba(41, 28, 3, 0.10);
+    }
+    &-2{
+        padding: 50px 40px;
+        border-radius: 20px;
+        padding-bottom: 46px;
+        box-shadow: none;
+        background: #D5F4F0;
+        @media #{$xl} {
+            padding: 50px 30px;
+        }
+        &:hover{
+            transform: translateY(-5px);
+            box-shadow: none;
+        }
+        & p{
+            font-size: 16px;
+            line-height: 24px;
+            margin-bottom: 0;
+        }
+    }
+    &-3{
+        & .tpservices__title-2 {
+            font-size: 23px;
+            letter-spacing: -0.52px;
+        }
+    }
+}
+
+
+
+.tp-bottom-quote {
+    & img {
+        margin-right: 14px;
+    }
+    & p {
+        margin: 0;
+        font-size: 24px;
+        font-family: var(--tp-font-heading);
+        color: #073D30;
+        & a {
+            font-weight: 600;
+            display: inline-flex;
+            flex-direction: column;
+            text-align: center;
+            letter-spacing: -0.96px;
+        }
+    }
+    &-2 {
+        & p{
+            font-family: var(--tp-font-heading-2);
+        }
+    }
+}
+
+.tpsv{
+    background:#EEFCEB;
+      padding:40px;
+      border-radius:20px;
+      @media #{$lg} {
+        padding: 25px;
+    }
+    &__icon{
+
+    }
+    &__content{
+        & p{
+            font-size: 16px;
+            line-height: 24px;
+            color: #055C4D;
+            margin:0;
+        }
+    }
+    &__title{
+        font-size: 24px;
+        font-weight: 700;
+        color: #055C4D;
+        letter-spacing: -0.48px;
+        @media #{$lg} {
+            font-size: 22px;
+        }
+    }
+}
+.tp-volunteer-shape{
+    &-1{
+        display: inline-block;
+        transform: translateX(100px);
+        & svg{
+            position: absolute;
+            top: -7px;
+            right: -12px;
+        }
+    }
+    &-2{
+        display: inline-block;
+        margin-top: 150px;
+        transform: translateX(-55px);
+        & svg{
+            position: absolute;
+            top: -7px;
+            left: -12px;
+        }
+    }
+}

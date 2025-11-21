@@ -1,0 +1,77 @@
+@use '../../utils/' as *;
+
+/*  3.17 Step  */
+
+.tp-step{
+    position: relative;
+    &-col{
+        @media #{$md} {
+            width: 50%;
+        }
+        @media #{$xs} {
+            width: 100%;
+        }
+        @media #{$sm} {
+            width: 50%;
+        }
+    }
+    &-number{
+        font-size: 26px;
+        color: #073D30;
+        background: #fff;
+        height: 80px;
+        width: 80px;
+        text-align: center;
+        line-height: 81px;
+        border-radius: 100%;
+        display: inline-block;
+    }
+    &-title{
+        color: #F8F3E7;
+        font-size: 26px;
+        margin-bottom: 10px;
+        letter-spacing: inherit;
+    }
+    &-content{
+        & p{
+            font-size: 16px;
+            font-weight: 500;
+            color: rgba(248, 243, 231, 0.60);
+            line-height: 24px;
+        }
+    }
+
+    &-arrow {
+        position: absolute;
+        right: -70px;
+        top: 25px;
+        @media #{$lg} {
+            right: -40px;
+        }
+    }
+    &-down-text{
+        color: rgb(248, 243, 231);
+        display: inline-block;
+        border: 1px solid rgba(248, 243, 231, 0.10);
+        padding: 6px 20px;
+        border-radius: 20px;
+    }
+    &-shape-1{
+        top: -40px;
+        left: 0;
+        height: 45px;
+    }
+    &-shape-2{
+        bottom: -40px;
+        left: 0;
+        height: 45px;
+    }
+    &-shape-3{
+        top: 16%;
+        left: 20%;
+    }
+    &-shape-4{
+        top: 23%;
+        right: 19%;
+    }
+}

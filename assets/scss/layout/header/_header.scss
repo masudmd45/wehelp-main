@@ -1,0 +1,360 @@
+@use '../../utils/' as *;
+
+/*  3.1 Header  */
+
+.tp-header{
+    &-transparent{
+        position: absolute;
+        top: 26px;
+        left: 0;
+        right: 0;
+    }
+    &-container{
+        max-width: 1424px;
+    }
+    &-row{
+        
+    }
+    &-bg{
+        padding-right: 5px;
+        border-radius: 12px;
+    }
+    &-logo{
+        z-index: 1;
+        position: relative;
+        &-box{
+            width: 200px;
+            flex: 0 0 auto;
+            border-radius: 12px 0 0 11px;
+            align-items: center;
+            display: flex;
+            justify-content: center;
+        }
+        &-shape{
+            position: relative;
+            & svg {
+                position: absolute;
+                left: 0;
+                top: 0;
+                height: 100%;
+            }
+        }
+        &-sep{
+            padding-left: 20px;
+            position: relative;
+            &::after{
+                content: "";
+                background: rgba(8, 55, 44, 0.2);
+                height: 30px;
+                width: 1px;
+                position: absolute;
+                right: -24px;
+                top: 50%;
+                transform: translateY(-50%);
+            }
+        }
+    }
+    &-menu{
+        & ul{
+            & li{
+                display: inline-block;
+                margin-right: 40px;
+                position: relative;
+                @media #{$xl} {
+                    margin-right: 28px;
+                }
+                @media #{$xxlm} {
+                    margin-right: 20px;
+                }
+                & a{
+                    display: inline-block;
+                    color: var(--tp-primary-color);
+                    font-size: 16px;
+                    font-weight: 600;
+                    padding: 21px 0;
+                }
+                &:hover {
+                    & > a{
+                        color: var(--tp-secondary-color);
+                    }
+                    & > .sub-menu{
+                        opacity: 1;
+                        visibility: visible;
+                        top: 100%;
+                    }
+                }
+                & .sub-menu {
+                    position: absolute;
+                    top: 105%;
+                    left: 0;
+                    background: #fff;
+                    width: 220px;
+                    padding: 18px 0;
+                    @include tp-transition(); 
+                    opacity: 0;
+                    visibility: hidden;
+                    z-index: 9;
+                    & li{
+                        margin-right: 0px;
+                        display: block;
+                        & a{
+                            padding: 3px 28px;
+                            display: block;
+
+                        }
+                        & .sub-menu {
+                            left: 102%;
+                            top: 0;
+                        }
+                        &:hover{
+                            & > .sub-menu{
+                                left: 100%;
+                            }
+                        }
+                    }
+                }
+            }
+        }
+    }
+    &-content{
+        width: 100%;
+        @media #{$lg} {
+            padding: 5px 0;
+            padding-right: 12px;
+        } 
+        @media #{$md} {
+            padding: 5px 0;
+            padding-right: 12px;
+        } 
+        @media #{$xs} {
+            padding: 16.2px 0;
+            padding-right: 0px;
+            padding-right: 12px;
+        } 
+    }
+    &-right {
+
+    }
+    &-phone {
+        & a {
+            color: #063D30;
+            font-size: 15px;
+            font-weight: 600;
+            display: flex;
+            align-items: center;
+            &:hover{
+                color: var(--tp-secondary-color);
+            }
+            & svg{
+                margin-right: 5px;
+            }
+        }
+    }
+    &-btn{
+       
+    }
+    &-toogle{
+        font-size: 34px;
+        color: #063D30;
+        border-radius: 5px;
+        &-2{
+            background:#fff;
+            padding:7px 14px;
+            font-size: 22px;
+            border-radius: 5px;
+        }
+    }
+}
+
+.tp-meta-dvir {
+	background: rgba(255, 255, 255, 0.20);
+	height: 20px;
+	width: 1px;
+	display: inline-block;
+	margin: 0 22px;
+}
+.tp-header-full{
+    &-area{
+        @media #{$lg,$md,$xs} {
+            padding: 10px 30px;
+        }
+    }
+    &-top{
+        @media #{$xl} {
+            padding-left: 50px;
+        }
+    }
+    &-meta{
+        display: flex;
+        align-items: center;
+        padding: 11px 0;
+        span {
+            color: #FFFFFF;
+            font-size: 14px; 
+            & svg {
+                margin-right: 6px;
+            }
+        }
+    }
+    &-row{
+        display: flex;
+        @media #{$lg,$md,$xs} {
+            justify-content: space-between;
+        }
+    }
+    &-logo{
+        background-color: #055C4D;
+        padding-left: 80px;
+        @media #{$xl} {
+            padding-left: 20px;
+        }
+        @media #{$lg,$md,$xs} {
+            padding-left: 0px;
+        }
+        &-shape{
+            border-style: solid;
+            border-width: 120px 0 0 86px;
+            border-color: transparent transparent transparent var(--tp-primary-color-2);
+            transform: rotate(0deg);
+            position: absolute;
+            right: -86px;
+            top: 0;
+            @media #{$xl} {
+                border-width: 120px 0 0 35px;
+                right: -35px;
+                transform: rotate(0deg);
+            }
+        }
+    }
+    &-left{
+        width: 260px;
+        flex: 0 0 auto;
+        display: flex;
+        align-items: center;
+        @media #{$xl} {
+            width: 180px;
+        }
+    }
+    &-middle{
+        background-color: #055C4D;
+        width: 100%;
+    }
+    &-right{
+        width: 260px;
+        flex: 0 0 auto;
+        @media #{$xl} {
+            width: 200px;
+        }
+    }
+}
+.tp-header-full-btn {
+    & a{
+        font-size: 18px;
+        font-weight: 600;
+        color: #FFCF4E;
+        font-family: "Tillana", system-ui;
+        @media #{$xl} {
+            font-size: 15px;
+        }
+    }
+    & svg {
+        position: absolute;
+        top: -13px;
+        left: 0;
+        right: 0;
+        margin: auto;
+    }
+}
+
+.tp-header-lang{
+	& ul {
+        & li {
+            list-style: none;
+            position: relative;
+            line-height: 1;
+            & a{
+                color: #FFFFFF;
+	            font-size: 14px;
+                line-height: 1;
+            }
+            & ul{
+                display: none;
+                position: absolute;
+                top: 173%;
+                left: 0;
+                background: #000;
+                width: 70px;
+                padding: 7px 15px;
+                z-index: 9;
+                & li{
+                    margin: 7px 0;
+                    & a{
+                        
+                    }
+                }
+            }
+        }
+    }
+}
+.tp-header-full-menu {
+	border-radius: 0 12px 12px 0;
+    @media #{$xl} {
+        padding-left: 50px;
+    }
+}
+.tp-header-full-logo-line{
+    background: #FFCF4E;
+    width: 6px;
+    height: calc(100% + 27px);
+    position: absolute;
+    top: -2px;
+    content: "";
+    z-index: 22222;
+    right: -5px;
+    transform: rotate(-36deg);
+    transform-origin: top right;
+    @media #{$xl} {
+        height: calc(100% + 6px);
+        right: -5px;
+        transform: rotate(-16deg);
+    }
+}
+
+.header-sticky {
+	position: fixed;
+	top: 10px;
+	left: 0;
+	right: 0;
+	-webkit-animation: 0.7s ease-in-out 0s normal none 1 running tpfadeInDown;
+	animation: 0.7s ease-in-out 0s normal none 1 running tpfadeInDown;
+	z-index: 55;
+    & .tp-header-bg{
+        box-shadow: 0px 20px 30px rgba(167, 167, 167, 0.1);
+    }
+    &.tp-header-full-area{
+        top: 0;
+        box-shadow: 0px 20px 30px rgba(167, 167, 167, 0.1);
+    }
+    & .tp-header-full-top{
+        display: none;
+    }
+    & .tp-header-full-logo-line {
+        width: 6px;
+        height: calc(100% + 30px);
+        top: -2px;
+        right: -5px;
+        transform: rotate(-46deg);
+        transform-origin: top right;
+    }
+    & .tp-header-full-logo-shape {
+        border-width: 70px 0 0 75px;
+        transform: rotate(0deg);
+        right: -75px;
+        top: 0;
+    }
+    & .tp-header-full-menu {
+        @media #{$xl} {
+            padding-left: 80px;
+        }
+    }
+}

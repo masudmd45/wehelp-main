@@ -1,0 +1,27 @@
+@use '../utils/' as *;
+
+/*  2.7 Pagination */
+
+.tp-pagination{
+    & li{
+        display: inline-block;
+        & a{
+            height: 50px;
+            width: 50px;
+            font-size: 14px;
+            font-weight: 500;
+            display: block;
+            color: #5A5860;
+            border-radius: 30px;
+            line-height: 50px;
+            text-align: center;
+            @include tp-transition();
+        }
+        &.current,&:hover{
+            & a{
+                background-color: #FE4E15;
+                color: #fff;
+            }
+        }
+    }
+}
